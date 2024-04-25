@@ -1,6 +1,11 @@
 - `Spring` : 3.2.5
 - `Java` : 17
 
+# ENV
+| name | value |
+| -- | -- |
+| 711_DOMAIN | local |
+| 711_BACKEND_PORT | 8080|
 
 # Swagger
 Spring doc vs Spring fox
