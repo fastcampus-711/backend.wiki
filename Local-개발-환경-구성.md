@@ -19,7 +19,7 @@ Spring doc vs Spring fox
 - `swagger-ui` : 핵심 로직
 - `springdoc-openapi` : swagger-ui 추상화하여 활용성을 넓히는 라이브러리
 
-#### application.yaml
+### application.yaml
 ```
 springdoc:
     default-produces-media-type: application/json;charset=UTF-8
