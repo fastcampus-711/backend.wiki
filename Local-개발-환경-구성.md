@@ -1,18 +1,21 @@
 - `Spring` : 3.2.5
+- `Gradle` : 8.7
 - `Java` : 17
 
 # ENV
 | name | value |
 | -- | -- |
-| 711_DOMAIN | local |
-| 711_BACKEND_PORT | 8080|
+| P711_BACKEND_PORT| 80|
+| MYSQL_DATABASE| '711' |
+| MYSQL_PORT| 3306 |
+| MYSQL_USER| fast |
 
 # Swagger
 Spring doc vs Spring fox
 - 두 라이브러리 모두 Spring framework을 사용하여, Swagger API 문서를 쉽게 사용하도록 하는 라이브러리 이다.
 
-## ✅ Spring Doc 선택
-- API Grouping 이 가능하여 선택하였다.
+## Spring Doc ✅
+- API Grouping 가능하다.
 - OpenAPI 3.0 스펙에 맞는 JSON을 만들어준다.
 
 ### 구성요소
