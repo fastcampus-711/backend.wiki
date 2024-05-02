@@ -1,5 +1,5 @@
 ### Swagger API
-`Spring doc`, `Spring fox` : 두 라이브러리 모두 Spring framework 사용하여, Swagger API 문서를 쉽게 사용하도록 하는 라이브러리 이다.
+`Spring doc`, `Spring fox` 두 라이브러리 모두 Spring framework 사용하여, Swagger API 문서를 쉽게 사용하도록 하는 라이브러리 이다.
 
 ### Spring Doc ✅
 - API Grouping 가능하다.
