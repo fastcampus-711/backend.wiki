@@ -203,4 +203,5 @@ Page<T> findByDtypeAndVisibleAndTitleContainingIgnoreCase(String dtype, boolean 
 #### 결론 
  - Indexing하는 Column의 개수가 많아질수록 **Duration Time은 감소하지만 Fetch Time은 증가**한다.
  - Order By 대상 Column의 경우 Index 최후순위에 배치해야 한다.
- 
+
+### 최선의 Index 지정 방식은 알았다. 이제 Join이 5번 진행됐을 때 앞서 찾은 최선의 환경에서의 조회 속도를 확인해보자.
